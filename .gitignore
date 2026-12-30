@@ -1,0 +1,12 @@
+# Local runtime state — never publish credentials or real device diagnostics.
+*.log
+.codex/
+auth.json
+.env
+.env.*
+*.pem
+*.key
+*.sqlite
+*.sqlite3
+__pycache__/
+.DS_Store
